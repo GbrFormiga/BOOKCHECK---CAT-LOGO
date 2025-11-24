@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiblioCheck - Catálogo de Livros</title>
+    <link rel="stylesheet" href="style-catalogo.css"> </head>
+<body>
+<header>
+    <div id="header-wrapper">
+        <h1>BiblioCheck</h1>
+        <p>Explore nosso catálogo e alugue seu próximo livro!</p>
+        
+        <a href="busca.html" id="btn-busca-catalogo" title="Buscar em todo o catálogo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="30" height="30">
+                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+            </svg>
+        </a>
+    </div>
+</header>
+
+    <main id="catalogo-main">
+        <h2>Catálogo Disponível</h2>
+        
+        <section id="categorias-container">
+            </section>
+    </main>
+    
+    <div id="modal-livro" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <div id="detalhes-livro">
+                </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 BiblioCheck. Suas histórias reúnidas em um só lugar.</p>
+    </footer>
+
+    <script src="catalogo.js"></script>
+    <script src="data.js"></script> 
+    <script src="catalogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiblioCheck - Pesquisa de Catálogo</title>
+    <link rel="stylesheet" href="style-catalogo.css"> <link rel="stylesheet" href="style-busca.css"> </head>
+<body>
+    <header>
+        <div id="header-content">
+            <a href="catalogo.html" id="btn-voltar-estilizado" title="Voltar para a separação por categorias">
+                <button type="button" class="btn-acao-voltar">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 5-5v4h4v2h-4v4z"/>
+                    </svg>
+                    Voltar
+                </button>
+            </a>
+            <h1>Busca Rápida</h1>
+        </div>
+        <div id="search-bar-container">
+            <input type="search" id="searchInput" placeholder="Digite o título do livro ou a categoria..." autofocus>
+        </div>
+    </header>
+
+    <main id="catalogo-unificado">
+        </main>
+    
+    <div id="modal-livro" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <div id="detalhes-livro">
+                </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script> 
+    <script src="busca.js"></script>
+</body>
+</html>

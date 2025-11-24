@@ -1,0 +1,240 @@
+:root {
+    --fundo-principal: #1e1e1e;
+    --fundo-secao: #2c2c2c;
+    --texto-claro: #f4f4f4;
+    --azul-tema: #5DADE2;
+    --verde-sucesso: #2ecc71;
+    --cinza-borda: #444;
+    --fonte-logo: 'Impact', 'Arial Black', sans-serif;
+    --fonte-corpo: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: var(--fonte-corpo);
+    background-color: var(--fundo-principal); 
+    color: var(--texto-claro);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.5em;
+    font-family: var(--fonte-logo);
+    color: var(--azul-tema);
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+header p {
+    color: #bbb;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 20px auto;
+}
+
+h2 {
+    color: var(--azul-tema); 
+    border-bottom: 3px solid var(--azul-tema);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.categoria {
+    margin-bottom: 40px;
+}
+
+.categoria h3 {
+    color: var(--texto-claro);
+    font-size: 1.8em;
+    border-left: 5px solid var(--azul-tema);
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.livros-lista {
+    display: flex;
+    overflow-x: auto;
+    gap: 25px;
+    padding-bottom: 15px;
+}
+
+.livro-card {
+    flex: 0 0 auto;
+    width: 200px; 
+    background: var(--fundo-secao);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.livro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+.livro-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid var(--cinza-borda);
+}
+
+.livro-card h4 {
+    color: var(--texto-claro);
+    font-size: 1.1em;
+    margin: 0 0 5px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.livro-card p {
+    color: var(--azul-tema);
+    font-weight: bold;
+    margin: 0;
+}
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 10; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background-color: var(--fundo-secao);
+    margin: 10% auto; 
+    padding: 30px;
+    border: 1px solid var(--azul-tema);
+    border-radius: 10px;
+    width: 80%;
+    max-width: 700px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+    animation: fadeIn 0.5s;
+}
+
+.fechar-modal {
+    color: var(--azul-tema);
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.fechar-modal:hover,
+.fechar-modal:focus {
+    color: var(--texto-claro);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#detalhes-livro {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+#detalhes-livro img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#detalhes-livro .info h3 {
+    color: var(--texto-claro);
+    margin-top: 0;
+    font-size: 2em;
+}
+
+#detalhes-livro .info p {
+    margin-bottom: 15px;
+}
+
+#detalhes-livro .info .price {
+    color: var(--verde-sucesso);
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e1e1e;
+    color: white;
+    margin-top: 30px;
+}
+
+header {
+    position: relative;
+    padding: 25px 0; 
+}
+
+#header-wrapper {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 50px;
+    text-align: center;
+}
+
+#btn-busca-catalogo {
+    position: absolute;
+    right: 20px; 
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--azul-tema);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+#btn-busca-catalogo svg {
+    fill: var(--azul-tema);
+    transition: fill 0.3s;
+}
+
+#btn-busca-catalogo:hover svg {
+    fill: var(--texto-claro);
+}
+
+.status-disponivel {
+    color: var(--verde-sucesso);
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block; 
+}
+
+.status-indisponivel {
+    color: #e74c3c; 
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+}
